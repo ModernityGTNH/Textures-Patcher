@@ -164,6 +164,11 @@ public final class PatchConditions {
         return mc != null && isFlagEnabled(mc, PackMetaReader.FLAG_ENCHANTED_BOOK);
     }
 
+    public static boolean shouldPatchJabbaBarrelTextures() {
+        Minecraft mc = Minecraft.getMinecraft();
+        return mc != null && isFlagEnabled(mc, PackMetaReader.FLAG_JABBA_BARREL);
+    }
+
     public static boolean isTextureAvailable(ResourceLocation texture) {
         Minecraft mc = Minecraft.getMinecraft();
         return mc != null && texture != null && isTextureAvailable(mc, texture);
@@ -231,6 +236,10 @@ public final class PatchConditions {
                 }
             } else if (PackMetaReader.FLAG_ENCHANTED_BOOK.equals(flagName)) {
                 if (meta.enableSeparateEnchantedBookTextures) {
+                    return true;
+                }
+            } else if (PackMetaReader.FLAG_JABBA_BARREL.equals(flagName)) {
+                if (meta.enablePatchJabbaBarrelTextures) {
                     return true;
                 }
             }

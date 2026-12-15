@@ -42,6 +42,7 @@
 | 模组 | 方块 / 物品 | 效果 | 材质名称 | 开关 |
 | --- | --- | --- | --- | --- |
 | Galacticraft | 奶酪块 | 把奶酪块的物品栏中的材质独立为贴图而非方块 | cheese_block.png | enableSpecialBlockInventoryTextures |
+| JABBA | 更好的桶 | 把原先用于上下面的材质改为始终用于正面的对面，并调整其他面使用侧面的材质（当正面在非上下面时，侧面材质会旋转90度） | / | enablePatchJabbaBarrelTextures |
 
 
 ---
@@ -64,7 +65,8 @@
 >    "enableSeparateEnchantedBookTextures":true,
 >    "enableSeparateGTCopperItemTextures": true,
 >
->    "enableSpecialBlockInventoryTextures": true
+>    "enableSpecialBlockInventoryTextures": true,
+>    "enablePatchJabbaBarrelTextures": true
 >  }
 >}
 >```
@@ -148,6 +150,7 @@ This mod **ships no textures**. It pulls textures from your resource pack to app
 | Mod | Block/Item | Effect&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; | Texture name | Toggle |
 | --- | --- | --- | --- | --- |
 | Galacticraft | Block of Cheese | Make Block of Cheese texture in Inventory to a separate texture instead of block style | cheese_block.png | enableSpecialBlockInventoryTextures |
+| JABBA | Better Barrel | Change the textures originally used for the top and bottom sides to always be used for the opposite side of the front, and adjust the other sides to use the side textures (when the front side is not on the top and bottom sides, the side textures will rotate 90 degrees) | / | enablePatchJabbaBarrelTextures |
 
 
 ---
@@ -170,7 +173,8 @@ How to enable:
 >    "enableSeparateEnchantedBookTextures":true,
 >    "enableSeparateGTCopperItemTextures": true,
 >
->    "enableSpecialBlockInventoryTextures": true
+>    "enableSpecialBlockInventoryTextures": true,
+>    "enablePatchJabbaBarrelTextures": true
 >  }
 >}
 >```

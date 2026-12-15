@@ -9,6 +9,8 @@
     "MixinAEBaseBlock",
     "MixinBaseBlockRender",
     "MixinBlock",
+    "MixinBlockBarrel",
+    "MixinBlockBarrelRenderer",
     "MixinBlockCheese",
     "MixinBlockFuelLoader",
     "MixinBlockJukebox",

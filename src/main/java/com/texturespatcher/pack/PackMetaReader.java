@@ -33,6 +33,7 @@ public final class PackMetaReader {
     public static final String FLAG_GT_COPPER_ITEM = "enableSeparateGTCopperItemTextures";
     public static final String FLAG_SPECIAL_BLOCK_INVENTORY = "enableSpecialBlockInventoryTextures";
     public static final String FLAG_ENCHANTED_BOOK = "enableSeparateEnchantedBookTextures";
+    public static final String FLAG_JABBA_BARREL = "enablePatchJabbaBarrelTextures";
 
     private static final String META_NAME = "pack.mcmeta";
 
@@ -68,7 +69,8 @@ public final class PackMetaReader {
             readFlag(flags, FLAG_SPAWN_EGG),
             readFlag(flags, FLAG_GT_COPPER_ITEM),
             readFlag(flags, FLAG_SPECIAL_BLOCK_INVENTORY),
-            readFlag(flags, FLAG_ENCHANTED_BOOK));
+            readFlag(flags, FLAG_ENCHANTED_BOOK),
+            readFlag(flags, FLAG_JABBA_BARREL));
         return meta.isEmpty() ? null : meta;
     }
 
