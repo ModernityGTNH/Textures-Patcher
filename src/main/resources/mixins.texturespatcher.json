@@ -27,6 +27,7 @@
     "MixinItemBlock",
     "MixinItemCircuitBoard",
     "MixinItemForestryMultiPass",
+    "MixinItemInsulatedTube",
     "MixinItemMonsterPlacer",
     "MixinItemOverlay",
     "MixinItemRenderer",

@@ -26,6 +26,7 @@
 | Forestry | 小型电子板<br>中型电子板<br>大型电子板<br>先进电子板 | circuitBoard_basic.png<br>circuitBoard_enhanced.png<br>circuitBoard_refined.png<br>circuitBoard_intricate.png | / | enableSeparateForestryCircuitBoardTextures |
 | Forestry | 铜电子管<br>锡电子管<br>青铜电子管<br>铁电子管<br>金电子管<br>钻石电子管<br>黑曜石电子管<br>烈焰电子管<br>橡胶电子管<br>绿宝石电子管<br>磷灰石电子管<br>青金石电子管<br>末影电子管<br>铀电子管 | electronTube_copper.png<br>electronTube_tin.png<br>electronTube_bronze.png<br>electronTube_iron.png<br>electronTube_gold.png<br>electronTube_diamond.png<br>electronTube_obsidian.png<br>electronTube_blaze.png<br>electronTube_rubber.png<br>electronTube_emerald.png<br>electronTube_apatite.png<br>electronTube_lapis.png<br>electronTube_ender.png<br>electronTube_uranium.png | / | enableSeparateForestryElectronTubeTextures |
 | Forestry | 蜂蜜滴 | honeyDrop.png | / | enableSeparateForestryHoneyDropTextures |
+| Forestry (Botany) | 铜-粘土恒温管<br>铜-圆石恒温管<br>铜-沙子恒温管<br>铜-陶瓦恒温管<br>铜-沙石恒温管<br>铜-石头恒温管<br>青铜-粘土恒温管<br>青铜-圆石恒温管<br>青铜-沙子恒温管<br>青铜-陶瓦恒温管<br>青铜-沙石恒温管<br>青铜-石头恒温管<br>锡-粘土恒温管<br>锡-圆石恒温管<br>锡-沙子恒温管<br>锡-陶瓦恒温管<br>锡-沙石恒温管<br>锡-石头恒温管<br>铁-粘土恒温管<br>铁-圆石恒温管<br>铁-沙子恒温管<br>铁-陶瓦恒温管<br>铁-沙石恒温管<br>铁-石头恒温管 | electronTube_copper_clay.png<br>electronTube_copper_cobblestone.png<br>electronTube_copper_sand.png<br>electronTube_copper_terracotta.png<br>electronTube_copper_sandstone.png<br>electronTube_copper_stone.png<br>electronTube_bronze_clay.png<br>electronTube_bronze_cobblestone.png<br>electronTube_bronze_sand.png<br>electronTube_bronze_terracotta.png<br>electronTube_bronze_sandstone.png<br>electronTube_bronze_stone.png<br>electronTube_tin_clay.png<br>electronTube_tin_cobblestone.png<br>electronTube_tin_sand.png<br>electronTube_tin_terracotta.png<br>electronTube_tin_sandstone.png<br>electronTube_tin_stone.png<br>electronTube_iron_clay.png<br>electronTube_iron_cobblestone.png<br>electronTube_iron_sand.png<br>electronTube_iron_terracotta.png<br>electronTube_iron_sandstone.png<br>electronTube_iron_stone.png | / | enableSeparateBotanyElectronTubeTextures |
 | GregTech | 铜锭<br>铜粒 | copper_ingot.png<br>copper_nugget.png | / | enableSeparateGTCopperItemTextures |
 | Galacticraft | 燃煤发电机 | coalGenerator_inactive.png<br>运行时：<br>coalGenerator_active.png | 正面 | enableTexturesPatcherBlocks |
 | Galacticraft | 压缩机 | compressor_inactive.png<br>运行时：<br>compressor_active.png | 正面 | enableTexturesPatcherBlocks |
@@ -61,6 +62,7 @@
 >    "enableSeparateForestryCircuitBoardTextures": true,
 >    "enableSeparateForestryElectronTubeTextures": true,
 >    "enableSeparateForestryHoneyDropTextures": true,
+>    "enableSeparateBotanyElectronTubeTextures": true,
 >    "enableSeparateSpawnEggTextures": true,
 >    "enableSeparateEnchantedBookTextures":true,
 >    "enableSeparateGTCopperItemTextures": true,
@@ -120,7 +122,7 @@ This mod **ships no textures**. It pulls textures from your resource pack to app
 
 ### Currently implemented patches:
 
-| Mod | Block/Item&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; | Texture name | Face replaced | Toggle |
+| Mod | Block/Item&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; | Texture name | Face replaced | Toggle |
 | --- | --- | --- | --- | --- |
 | Vanilla | Jukebox | jukebox_bottom.png | Bottom | enableTexturesPatcherBlocks |
 | Vanilla | Bat Spawn Egg<br>Blaze Spawn Egg<br>Cave Spider Spawn Egg<br>Chicken Spawn Egg<br>Cow Spawn Egg<br>Creeper Spawn Egg<br>Enderman Spawn Egg<br>Ghast Spawn Egg<br>Horse Spawn Egg<br>Magma Cube Spawn Egg<br>Mooshroom Spawn Egg<br>Ocelot Spawn Egg<br>Pig Spawn Egg<br>Sheep Spawn Egg<br>Silverfish Spawn Egg<br>Skeleton Spawn Egg<br>Slime Spawn Egg<br>Spider Spawn Egg<br>Squid Spawn Egg<br>Villager Spawn Egg<br>Witch Spawn Egg<br>Wolf Spawn Egg<br>Zombified Piglin Spawn Egg<br>Zombie Spawn Egg | bat_spawn_egg.png<br>blaze_spawn_egg.png<br>cave_spider_spawn_egg.png<br>chicken_spawn_egg.png<br>cow_spawn_egg.png<br>creeper_spawn_egg.png<br>enderman_spawn_egg.png<br>ghast_spawn_egg.png<br>horse_spawn_egg.png<br>magma_cube_spawn_egg.png<br>mooshroom_spawn_egg.png<br>ocelot_spawn_egg.png<br>pig_spawn_egg.png<br>sheep_spawn_egg.png<br>silverfish_spawn_egg.png<br>skeleton_spawn_egg.png<br>slime_spawn_egg.png<br>spider_spawn_egg.png<br>squid_spawn_egg.png<br>villager_spawn_egg.png<br>witch_spawn_egg.png<br>wolf_spawn_egg.png<br>zombified_piglin_spawn_egg.png<br>zombie_spawn_egg.png | / | enableSeparateSpawnEggTextures |
@@ -134,6 +136,7 @@ This mod **ships no textures**. It pulls textures from your resource pack to app
 | Forestry | Basic Circuit Board<br>Enhanced Circuit Board<br>Refined Circuit Board<br>Intricate Circuit Board | circuitBoard_basic.png<br>circuitBoard_enhanced.png<br>circuitBoard_refined.png<br>circuitBoard_intricate.png | / | enableSeparateForestryCircuitBoardTextures |
 | Forestry | Copper Electron Tube<br>Tin Electron Tube<br>Bronze Electron Tube<br>Iron Electron Tube<br>Golden Electron Tube<br>Diamantine Electron Tube<br>Obsidian Electron Tube<br>Blazing Electron Tube<br>Rubberised Electron Tube<br>Emerald Electron Tube<br>Apatine Electron Tube<br>Lapis Electron Tube<br>Ender Electron Tube<br>Uranium238 Electron Tube | electronTube_copper.png<br>electronTube_tin.png<br>electronTube_bronze.png<br>electronTube_iron.png<br>electronTube_gold.png<br>electronTube_diamond.png<br>electronTube_obsidian.png<br>electronTube_blaze.png<br>electronTube_rubber.png<br>electronTube_emerald.png<br>electronTube_apatite.png<br>electronTube_lapis.png<br>electronTube_ender.png<br>electronTube_uranium.png | / | enableSeparateForestryElectronTubeTextures |
 | Forestry | Honey Drop | honeyDrop.png | / | enableSeparateForestryHoneyDropTextures |
+| Forestry (Botany) | Copper Clay Insulated Electron Tube<br>Copper Cobblestone Insulated Electron Tube<br>Copper Sand Insulated Electron Tube<br>Copper Hardened Clay Insulated Electron Tube<br>Copper Sandstone Insulated Electron Tube<br>Copper Stone Insulated Electron Tube<br>Bronze Clay Insulated Electron Tube<br>Bronze Cobblestone Insulated Electron Tube<br>Bronze Sand Insulated Electron Tube<br>Bronze Hardened Clay Insulated Electron Tube<br>Bronze Sandstone Insulated Electron Tube<br>Bronze Stone Insulated Electron Tube<br>Tin Clay Insulated Electron Tube<br>Tin Cobblestone Insulated Electron Tube<br>Tin Sand Insulated Electron Tube<br>Tin Hardened Clay Insulated Electron Tube<br>Tin Sandstone Insulated Electron Tube<br>Tin Stone Insulated Electron Tube<br>Iron Clay Insulated Electron Tube<br>Iron Cobblestone Insulated Electron Tube<br>Iron Sand Insulated Electron Tube<br>Iron Hardened Clay Insulated Electron Tube<br>Iron Sandstone Insulated Electron Tube<br>Iron Stone Insulated Electron Tube | electronTube_copper_clay.png<br>electronTube_copper_cobblestone.png<br>electronTube_copper_sand.png<br>electronTube_copper_terracotta.png<br>electronTube_copper_sandstone.png<br>electronTube_copper_stone.png<br>electronTube_bronze_clay.png<br>electronTube_bronze_cobblestone.png<br>electronTube_bronze_sand.png<br>electronTube_bronze_terracotta.png<br>electronTube_bronze_sandstone.png<br>electronTube_bronze_stone.png<br>electronTube_tin_clay.png<br>electronTube_tin_cobblestone.png<br>electronTube_tin_sand.png<br>electronTube_tin_terracotta.png<br>electronTube_tin_sandstone.png<br>electronTube_tin_stone.png<br>electronTube_iron_clay.png<br>electronTube_iron_cobblestone.png<br>electronTube_iron_sand.png<br>electronTube_iron_terracotta.png<br>electronTube_iron_sandstone.png<br>electronTube_iron_stone.png | / | enableSeparateBotanyElectronTubeTextures |
 | GregTech | Copper Ingot<br>Copper Nugget | copper_ingot.png<br>copper_nugget.png | / | enableSeparateGTCopperItemTextures |
 | Galacticraft | Coal Generator | coalGenerator_inactive.png<br>While running:<br>coalGenerator_active.png | Front | enableTexturesPatcherBlocks |
 | Galacticraft | Compressor | compressor_inactive.png<br>While running:<br>compressor_active.png | Front | enableTexturesPatcherBlocks |
@@ -169,6 +172,7 @@ How to enable:
 >    "enableSeparateForestryCircuitBoardTextures": true,
 >    "enableSeparateForestryElectronTubeTextures": true,
 >    "enableSeparateForestryHoneyDropTextures": true,
+>    "enableSeparateBotanyElectronTubeTextures": true,
 >    "enableSeparateSpawnEggTextures": true,
 >    "enableSeparateEnchantedBookTextures":true,
 >    "enableSeparateGTCopperItemTextures": true,
@@ -193,15 +197,15 @@ Each toggle is independent, so you may include only one of them. When a single t
 
 ### Spawn egg texture rules:
 
-- All the spawn egg textures goes to `assets/minecraft/textures/items/`, never into a mod path.
+- All the spawn egg textures go to `assets/minecraft/textures/items/`, never into a mod path.
 - Note: in GTNH the enderman spawn egg is overridden by Hardcore Ender Expansion, so when only `enderman_spawn_egg.png` is provided, the in-game enderman spawn egg keeps its vanilla appearance and stays unchanged.
 
 ### Enchanted book texture rules：
 
-- All the enchanted book textures goes to `assets/minecraft/textures/items/`, never into a mod path.
+- All the enchanted book textures go to `assets/minecraft/textures/items/`, never into a mod path.
 
 ### GT copper material items texture rules：
-- Notice: GT copper ingot and copper nugget textures goes to `assets/minecraft/textures/items/`, not into GT's path.
+- Notice: GT copper ingot and copper nugget textures go to `assets/minecraft/textures/items/`, not into GT's path.
 
 **NOT GONNA CHANGE OTHER MATERIAL TEXTURES CURRENTLY FOR GT ALREADY MAKING CHANGES IN PROGRESS.**
 

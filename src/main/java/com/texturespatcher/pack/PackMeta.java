@@ -10,6 +10,8 @@ public final class PackMeta {
 
     public final boolean enableSeparateForestryHoneyDropTextures;
 
+    public final boolean enableSeparateBotanyElectronTubeTextures;
+
     public final boolean enableSeparateSpawnEggTextures;
 
     public final boolean enableSeparateGTCopperItemTextures;
@@ -22,13 +24,14 @@ public final class PackMeta {
 
     public PackMeta(boolean enableTexturesPatcherBlocks, boolean enableSeparateForestryCircuitBoardTextures,
         boolean enableSeparateForestryElectronTubeTextures, boolean enableSeparateForestryHoneyDropTextures,
-        boolean enableSeparateSpawnEggTextures, boolean enableSeparateGTCopperItemTextures,
-        boolean enableSpecialBlockInventoryTextures, boolean enableSeparateEnchantedBookTextures,
-        boolean enablePatchJabbaBarrelTextures) {
+        boolean enableSeparateBotanyElectronTubeTextures, boolean enableSeparateSpawnEggTextures,
+        boolean enableSeparateGTCopperItemTextures, boolean enableSpecialBlockInventoryTextures,
+        boolean enableSeparateEnchantedBookTextures, boolean enablePatchJabbaBarrelTextures) {
         this.enableTexturesPatcherBlocks = enableTexturesPatcherBlocks;
         this.enableSeparateForestryCircuitBoardTextures = enableSeparateForestryCircuitBoardTextures;
         this.enableSeparateForestryElectronTubeTextures = enableSeparateForestryElectronTubeTextures;
         this.enableSeparateForestryHoneyDropTextures = enableSeparateForestryHoneyDropTextures;
+        this.enableSeparateBotanyElectronTubeTextures = enableSeparateBotanyElectronTubeTextures;
         this.enableSeparateSpawnEggTextures = enableSeparateSpawnEggTextures;
         this.enableSeparateGTCopperItemTextures = enableSeparateGTCopperItemTextures;
         this.enableSpecialBlockInventoryTextures = enableSpecialBlockInventoryTextures;
@@ -41,6 +44,7 @@ public final class PackMeta {
         return !this.enableTexturesPatcherBlocks && !this.enableSeparateForestryCircuitBoardTextures
             && !this.enableSeparateForestryElectronTubeTextures
             && !this.enableSeparateForestryHoneyDropTextures
+            && !this.enableSeparateBotanyElectronTubeTextures
             && !this.enableSeparateSpawnEggTextures
             && !this.enableSeparateGTCopperItemTextures
             && !this.enableSpecialBlockInventoryTextures
@@ -54,6 +58,7 @@ public final class PackMeta {
             + ", enableSeparateForestryCircuitBoardTextures=" + this.enableSeparateForestryCircuitBoardTextures
             + ", enableSeparateForestryElectronTubeTextures=" + this.enableSeparateForestryElectronTubeTextures
             + ", enableSeparateForestryHoneyDropTextures=" + this.enableSeparateForestryHoneyDropTextures
+            + ", enableSeparateBotanyElectronTubeTextures=" + this.enableSeparateBotanyElectronTubeTextures
             + ", enableSeparateSpawnEggTextures=" + this.enableSeparateSpawnEggTextures
             + ", enableSeparateGTCopperItemTextures=" + this.enableSeparateGTCopperItemTextures
             + ", enableSpecialBlockInventoryTextures=" + this.enableSpecialBlockInventoryTextures

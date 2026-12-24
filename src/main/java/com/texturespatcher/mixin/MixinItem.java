@@ -12,6 +12,7 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
+import com.texturespatcher.patch.BotanyTubeTextures;
 import com.texturespatcher.patch.CopperItemTextures;
 import com.texturespatcher.patch.EnchantedBookTextures;
 import com.texturespatcher.patch.SpawnEggTextures;
@@ -44,6 +45,9 @@ public class MixinItem {
     @Inject(method = "getIconIndex", at = @At("HEAD"), cancellable = true)
     private void texturespatcher$enchantedBookIcon(ItemStack stack, CallbackInfoReturnable<IIcon> cir) {
         IIcon icon = EnchantedBookTextures.iconForStack(stack);
+        if (icon == null) {
+            icon = BotanyTubeTextures.iconForStack(stack);
+        }
         if (icon != null) {
             cir.setReturnValue(icon);
         }

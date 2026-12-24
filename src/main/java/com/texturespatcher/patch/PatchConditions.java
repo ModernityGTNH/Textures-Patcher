@@ -46,6 +46,32 @@ public final class PatchConditions {
     public static final ResourceLocation[] FORESTRY_HONEY_DROPS = new ResourceLocation[] {
         new ResourceLocation("forestry", "textures/items/honeyDrop.png"), null, null };
 
+    public static final ResourceLocation[] BOTANY_INSULATED_TUBES = new ResourceLocation[] {
+        new ResourceLocation("botany", "textures/items/electronTube_copper_clay.png"),
+        new ResourceLocation("botany", "textures/items/electronTube_copper_cobblestone.png"),
+        new ResourceLocation("botany", "textures/items/electronTube_copper_sand.png"),
+        new ResourceLocation("botany", "textures/items/electronTube_copper_terracotta.png"),
+        new ResourceLocation("botany", "textures/items/electronTube_copper_stone.png"),
+        new ResourceLocation("botany", "textures/items/electronTube_copper_sandstone.png"),
+        new ResourceLocation("botany", "textures/items/electronTube_tin_clay.png"),
+        new ResourceLocation("botany", "textures/items/electronTube_tin_cobblestone.png"),
+        new ResourceLocation("botany", "textures/items/electronTube_tin_sand.png"),
+        new ResourceLocation("botany", "textures/items/electronTube_tin_terracotta.png"),
+        new ResourceLocation("botany", "textures/items/electronTube_tin_stone.png"),
+        new ResourceLocation("botany", "textures/items/electronTube_tin_sandstone.png"),
+        new ResourceLocation("botany", "textures/items/electronTube_bronze_clay.png"),
+        new ResourceLocation("botany", "textures/items/electronTube_bronze_cobblestone.png"),
+        new ResourceLocation("botany", "textures/items/electronTube_bronze_sand.png"),
+        new ResourceLocation("botany", "textures/items/electronTube_bronze_terracotta.png"),
+        new ResourceLocation("botany", "textures/items/electronTube_bronze_stone.png"),
+        new ResourceLocation("botany", "textures/items/electronTube_bronze_sandstone.png"),
+        new ResourceLocation("botany", "textures/items/electronTube_iron_clay.png"),
+        new ResourceLocation("botany", "textures/items/electronTube_iron_cobblestone.png"),
+        new ResourceLocation("botany", "textures/items/electronTube_iron_sand.png"),
+        new ResourceLocation("botany", "textures/items/electronTube_iron_terracotta.png"),
+        new ResourceLocation("botany", "textures/items/electronTube_iron_stone.png"),
+        new ResourceLocation("botany", "textures/items/electronTube_iron_sandstone.png") };
+
     public static final ResourceLocation AE2_VIBRATION_CHAMBER_TOP = new ResourceLocation(
         "appliedenergistics2",
         "textures/blocks/BlockVibrationChamberTop.png");
@@ -127,6 +153,11 @@ public final class PatchConditions {
     public static boolean shouldPatchForestryElectronTubes() {
         Minecraft mc = Minecraft.getMinecraft();
         return mc != null && isFlagEnabled(mc, PackMetaReader.FLAG_FORESTRY_ELECTRON_TUBE);
+    }
+
+    public static boolean shouldPatchBotanyElectronTubes() {
+        Minecraft mc = Minecraft.getMinecraft();
+        return mc != null && isFlagEnabled(mc, PackMetaReader.FLAG_BOTANY_ELECTRON_TUBE);
     }
 
     public static boolean shouldPatchForestryHoneyDrops() {
@@ -220,6 +251,10 @@ public final class PatchConditions {
                 }
             } else if (PackMetaReader.FLAG_FORESTRY_HONEY_DROP.equals(flagName)) {
                 if (meta.enableSeparateForestryHoneyDropTextures) {
+                    return true;
+                }
+            } else if (PackMetaReader.FLAG_BOTANY_ELECTRON_TUBE.equals(flagName)) {
+                if (meta.enableSeparateBotanyElectronTubeTextures) {
                     return true;
                 }
             } else if (PackMetaReader.FLAG_SPAWN_EGG.equals(flagName)) {
