@@ -2,7 +2,7 @@ plugins {
     id("com.gtnewhorizons.gtnhconvention")
 }
 
-version = "1.0.8"
+version = "1.0.9"
 
 tasks.withType<org.gradle.api.tasks.bundling.Jar>().configureEach {
     exclude("mcp/mobius/**")

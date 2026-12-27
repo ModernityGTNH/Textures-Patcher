@@ -35,6 +35,8 @@ public final class PackMetaReader {
     public static final String FLAG_SPECIAL_BLOCK_INVENTORY = "enableSpecialBlockInventoryTextures";
     public static final String FLAG_ENCHANTED_BOOK = "enableSeparateEnchantedBookTextures";
     public static final String FLAG_JABBA_BARREL = "enablePatchJabbaBarrelTextures";
+    public static final String FLAG_GUI_ADJUSTMENT = "enableGUIAdjustmentTextures";
+    public static final String GUI_ADJUSTMENT_GT_INFINITY_SPRAY_CAN = "GT_infinity_spary_can";
 
     private static final String META_NAME = "pack.mcmeta";
 
@@ -72,8 +74,17 @@ public final class PackMetaReader {
             readFlag(flags, FLAG_GT_COPPER_ITEM),
             readFlag(flags, FLAG_SPECIAL_BLOCK_INVENTORY),
             readFlag(flags, FLAG_ENCHANTED_BOOK),
-            readFlag(flags, FLAG_JABBA_BARREL));
+            readFlag(flags, FLAG_JABBA_BARREL),
+            readGuiAdjustmentFlag(flags));
         return meta.isEmpty() ? null : meta;
+    }
+
+    private static boolean readGuiAdjustmentFlag(JsonObject flags) {
+        JsonElement section = flags.get(FLAG_GUI_ADJUSTMENT);
+        if (section == null || !section.isJsonObject()) {
+            return false;
+        }
+        return readFlag(section.getAsJsonObject(), GUI_ADJUSTMENT_GT_INFINITY_SPRAY_CAN);
     }
 
     private static boolean readFlag(JsonObject flags, String name) {

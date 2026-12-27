@@ -26,7 +26,7 @@
 | Forestry | 小型电子板<br>中型电子板<br>大型电子板<br>先进电子板 | circuitBoard_basic.png<br>circuitBoard_enhanced.png<br>circuitBoard_refined.png<br>circuitBoard_intricate.png | / | enableSeparateForestryCircuitBoardTextures |
 | Forestry | 铜电子管<br>锡电子管<br>青铜电子管<br>铁电子管<br>金电子管<br>钻石电子管<br>黑曜石电子管<br>烈焰电子管<br>橡胶电子管<br>绿宝石电子管<br>磷灰石电子管<br>青金石电子管<br>末影电子管<br>铀电子管 | electronTube_copper.png<br>electronTube_tin.png<br>electronTube_bronze.png<br>electronTube_iron.png<br>electronTube_gold.png<br>electronTube_diamond.png<br>electronTube_obsidian.png<br>electronTube_blaze.png<br>electronTube_rubber.png<br>electronTube_emerald.png<br>electronTube_apatite.png<br>electronTube_lapis.png<br>electronTube_ender.png<br>electronTube_uranium.png | / | enableSeparateForestryElectronTubeTextures |
 | Forestry | 蜂蜜滴 | honeyDrop.png | / | enableSeparateForestryHoneyDropTextures |
-| Forestry (Botany) | 铜-粘土恒温管<br>铜-圆石恒温管<br>铜-沙子恒温管<br>铜-陶瓦恒温管<br>铜-沙石恒温管<br>铜-石头恒温管<br>青铜-粘土恒温管<br>青铜-圆石恒温管<br>青铜-沙子恒温管<br>青铜-陶瓦恒温管<br>青铜-沙石恒温管<br>青铜-石头恒温管<br>锡-粘土恒温管<br>锡-圆石恒温管<br>锡-沙子恒温管<br>锡-陶瓦恒温管<br>锡-沙石恒温管<br>锡-石头恒温管<br>铁-粘土恒温管<br>铁-圆石恒温管<br>铁-沙子恒温管<br>铁-陶瓦恒温管<br>铁-沙石恒温管<br>铁-石头恒温管 | electronTube_copper_clay.png<br>electronTube_copper_cobblestone.png<br>electronTube_copper_sand.png<br>electronTube_copper_terracotta.png<br>electronTube_copper_sandstone.png<br>electronTube_copper_stone.png<br>electronTube_bronze_clay.png<br>electronTube_bronze_cobblestone.png<br>electronTube_bronze_sand.png<br>electronTube_bronze_terracotta.png<br>electronTube_bronze_sandstone.png<br>electronTube_bronze_stone.png<br>electronTube_tin_clay.png<br>electronTube_tin_cobblestone.png<br>electronTube_tin_sand.png<br>electronTube_tin_terracotta.png<br>electronTube_tin_sandstone.png<br>electronTube_tin_stone.png<br>electronTube_iron_clay.png<br>electronTube_iron_cobblestone.png<br>electronTube_iron_sand.png<br>electronTube_iron_terracotta.png<br>electronTube_iron_sandstone.png<br>electronTube_iron_stone.png | / | enableSeparateBotanyElectronTubeTextures |
+| Botany | 铜-粘土恒温管<br>铜-圆石恒温管<br>铜-沙子恒温管<br>铜-陶瓦恒温管<br>铜-沙石恒温管<br>铜-石头恒温管<br>青铜-粘土恒温管<br>青铜-圆石恒温管<br>青铜-沙子恒温管<br>青铜-陶瓦恒温管<br>青铜-沙石恒温管<br>青铜-石头恒温管<br>锡-粘土恒温管<br>锡-圆石恒温管<br>锡-沙子恒温管<br>锡-陶瓦恒温管<br>锡-沙石恒温管<br>锡-石头恒温管<br>铁-粘土恒温管<br>铁-圆石恒温管<br>铁-沙子恒温管<br>铁-陶瓦恒温管<br>铁-沙石恒温管<br>铁-石头恒温管 | electronTube_copper_clay.png<br>electronTube_copper_cobblestone.png<br>electronTube_copper_sand.png<br>electronTube_copper_terracotta.png<br>electronTube_copper_sandstone.png<br>electronTube_copper_stone.png<br>electronTube_bronze_clay.png<br>electronTube_bronze_cobblestone.png<br>electronTube_bronze_sand.png<br>electronTube_bronze_terracotta.png<br>electronTube_bronze_sandstone.png<br>electronTube_bronze_stone.png<br>electronTube_tin_clay.png<br>electronTube_tin_cobblestone.png<br>electronTube_tin_sand.png<br>electronTube_tin_terracotta.png<br>electronTube_tin_sandstone.png<br>electronTube_tin_stone.png<br>electronTube_iron_clay.png<br>electronTube_iron_cobblestone.png<br>electronTube_iron_sand.png<br>electronTube_iron_terracotta.png<br>electronTube_iron_sandstone.png<br>electronTube_iron_stone.png | / | enableSeparateBotanyElectronTubeTextures |
 | GregTech | 铜锭<br>铜粒 | copper_ingot.png<br>copper_nugget.png | / | enableSeparateGTCopperItemTextures |
 | Galacticraft | 燃煤发电机 | coalGenerator_inactive.png<br>运行时：<br>coalGenerator_active.png | 正面 | enableTexturesPatcherBlocks |
 | Galacticraft | 压缩机 | compressor_inactive.png<br>运行时：<br>compressor_active.png | 正面 | enableTexturesPatcherBlocks |
@@ -40,10 +40,11 @@
 
 ### 其他实现的特殊补丁
 
-| 模组 | 方块 / 物品 | 效果 | 材质名称 | 开关 |
+| 模组 | 方块 / 物品 / GUI | 效果 | 材质名称 | 开关 |
 | --- | --- | --- | --- | --- |
 | Galacticraft | 奶酪块 | 把奶酪块的物品栏中的材质独立为贴图而非方块 | cheese_block.png | enableSpecialBlockInventoryTextures |
 | JABBA | 更好的桶 | 把原先用于上下面的材质改为始终用于正面的对面，并调整其他面使用侧面的材质（当正面在非上下面时，侧面材质会旋转90度） | / | enablePatchJabbaBarrelTextures |
+| GregTech | 无限喷漆罐 选择颜色界面 | 将原先调用minecraft的黑色/棕色/蓝色/白色的图标修改为独立的图标 | black_dye.png<br>brown_dye.png<br>blue_dye.png<br>white_dye.png | enableGUIAdjustmentTextures:{GT_infinity_spary_can} |
 
 
 ---
@@ -68,7 +69,11 @@
 >    "enableSeparateGTCopperItemTextures": true,
 >
 >    "enableSpecialBlockInventoryTextures": true,
->    "enablePatchJabbaBarrelTextures": true
+>    "enablePatchJabbaBarrelTextures": true,
+>
+>    "enableGUIAdjustmentTextures":{
+>       "GT_infinity_spary_can": true
+>    }
 >  }
 >}
 >```
@@ -98,6 +103,9 @@
 - 注意：GT的铜锭与铜粒的贴图位于`assets/minecraft/textures/items/`而不是GT的文件夹下。
 
 **最近不考虑修改其他GT的材料材质。因为GT那边已经在做材料材质的相关修改了。**
+
+### GT无限喷漆罐GUI修改规则：
+- 所有颜色Icon材质均放在 `assets/minecraft/textures/items/`。
 
 ---
 
@@ -136,7 +144,7 @@ This mod **ships no textures**. It pulls textures from your resource pack to app
 | Forestry | Basic Circuit Board<br>Enhanced Circuit Board<br>Refined Circuit Board<br>Intricate Circuit Board | circuitBoard_basic.png<br>circuitBoard_enhanced.png<br>circuitBoard_refined.png<br>circuitBoard_intricate.png | / | enableSeparateForestryCircuitBoardTextures |
 | Forestry | Copper Electron Tube<br>Tin Electron Tube<br>Bronze Electron Tube<br>Iron Electron Tube<br>Golden Electron Tube<br>Diamantine Electron Tube<br>Obsidian Electron Tube<br>Blazing Electron Tube<br>Rubberised Electron Tube<br>Emerald Electron Tube<br>Apatine Electron Tube<br>Lapis Electron Tube<br>Ender Electron Tube<br>Uranium238 Electron Tube | electronTube_copper.png<br>electronTube_tin.png<br>electronTube_bronze.png<br>electronTube_iron.png<br>electronTube_gold.png<br>electronTube_diamond.png<br>electronTube_obsidian.png<br>electronTube_blaze.png<br>electronTube_rubber.png<br>electronTube_emerald.png<br>electronTube_apatite.png<br>electronTube_lapis.png<br>electronTube_ender.png<br>electronTube_uranium.png | / | enableSeparateForestryElectronTubeTextures |
 | Forestry | Honey Drop | honeyDrop.png | / | enableSeparateForestryHoneyDropTextures |
-| Forestry (Botany) | Copper Clay Insulated Electron Tube<br>Copper Cobblestone Insulated Electron Tube<br>Copper Sand Insulated Electron Tube<br>Copper Hardened Clay Insulated Electron Tube<br>Copper Sandstone Insulated Electron Tube<br>Copper Stone Insulated Electron Tube<br>Bronze Clay Insulated Electron Tube<br>Bronze Cobblestone Insulated Electron Tube<br>Bronze Sand Insulated Electron Tube<br>Bronze Hardened Clay Insulated Electron Tube<br>Bronze Sandstone Insulated Electron Tube<br>Bronze Stone Insulated Electron Tube<br>Tin Clay Insulated Electron Tube<br>Tin Cobblestone Insulated Electron Tube<br>Tin Sand Insulated Electron Tube<br>Tin Hardened Clay Insulated Electron Tube<br>Tin Sandstone Insulated Electron Tube<br>Tin Stone Insulated Electron Tube<br>Iron Clay Insulated Electron Tube<br>Iron Cobblestone Insulated Electron Tube<br>Iron Sand Insulated Electron Tube<br>Iron Hardened Clay Insulated Electron Tube<br>Iron Sandstone Insulated Electron Tube<br>Iron Stone Insulated Electron Tube | electronTube_copper_clay.png<br>electronTube_copper_cobblestone.png<br>electronTube_copper_sand.png<br>electronTube_copper_terracotta.png<br>electronTube_copper_sandstone.png<br>electronTube_copper_stone.png<br>electronTube_bronze_clay.png<br>electronTube_bronze_cobblestone.png<br>electronTube_bronze_sand.png<br>electronTube_bronze_terracotta.png<br>electronTube_bronze_sandstone.png<br>electronTube_bronze_stone.png<br>electronTube_tin_clay.png<br>electronTube_tin_cobblestone.png<br>electronTube_tin_sand.png<br>electronTube_tin_terracotta.png<br>electronTube_tin_sandstone.png<br>electronTube_tin_stone.png<br>electronTube_iron_clay.png<br>electronTube_iron_cobblestone.png<br>electronTube_iron_sand.png<br>electronTube_iron_terracotta.png<br>electronTube_iron_sandstone.png<br>electronTube_iron_stone.png | / | enableSeparateBotanyElectronTubeTextures |
+| Botany | Copper Clay Insulated Electron Tube<br>Copper Cobblestone Insulated Electron Tube<br>Copper Sand Insulated Electron Tube<br>Copper Hardened Clay Insulated Electron Tube<br>Copper Sandstone Insulated Electron Tube<br>Copper Stone Insulated Electron Tube<br>Bronze Clay Insulated Electron Tube<br>Bronze Cobblestone Insulated Electron Tube<br>Bronze Sand Insulated Electron Tube<br>Bronze Hardened Clay Insulated Electron Tube<br>Bronze Sandstone Insulated Electron Tube<br>Bronze Stone Insulated Electron Tube<br>Tin Clay Insulated Electron Tube<br>Tin Cobblestone Insulated Electron Tube<br>Tin Sand Insulated Electron Tube<br>Tin Hardened Clay Insulated Electron Tube<br>Tin Sandstone Insulated Electron Tube<br>Tin Stone Insulated Electron Tube<br>Iron Clay Insulated Electron Tube<br>Iron Cobblestone Insulated Electron Tube<br>Iron Sand Insulated Electron Tube<br>Iron Hardened Clay Insulated Electron Tube<br>Iron Sandstone Insulated Electron Tube<br>Iron Stone Insulated Electron Tube | electronTube_copper_clay.png<br>electronTube_copper_cobblestone.png<br>electronTube_copper_sand.png<br>electronTube_copper_terracotta.png<br>electronTube_copper_sandstone.png<br>electronTube_copper_stone.png<br>electronTube_bronze_clay.png<br>electronTube_bronze_cobblestone.png<br>electronTube_bronze_sand.png<br>electronTube_bronze_terracotta.png<br>electronTube_bronze_sandstone.png<br>electronTube_bronze_stone.png<br>electronTube_tin_clay.png<br>electronTube_tin_cobblestone.png<br>electronTube_tin_sand.png<br>electronTube_tin_terracotta.png<br>electronTube_tin_sandstone.png<br>electronTube_tin_stone.png<br>electronTube_iron_clay.png<br>electronTube_iron_cobblestone.png<br>electronTube_iron_sand.png<br>electronTube_iron_terracotta.png<br>electronTube_iron_sandstone.png<br>electronTube_iron_stone.png | / | enableSeparateBotanyElectronTubeTextures |
 | GregTech | Copper Ingot<br>Copper Nugget | copper_ingot.png<br>copper_nugget.png | / | enableSeparateGTCopperItemTextures |
 | Galacticraft | Coal Generator | coalGenerator_inactive.png<br>While running:<br>coalGenerator_active.png | Front | enableTexturesPatcherBlocks |
 | Galacticraft | Compressor | compressor_inactive.png<br>While running:<br>compressor_active.png | Front | enableTexturesPatcherBlocks |
@@ -154,6 +162,7 @@ This mod **ships no textures**. It pulls textures from your resource pack to app
 | --- | --- | --- | --- | --- |
 | Galacticraft | Block of Cheese | Make Block of Cheese texture in Inventory to a separate texture instead of block style | cheese_block.png | enableSpecialBlockInventoryTextures |
 | JABBA | Better Barrel | Change the textures originally used for the top and bottom sides to always be used for the opposite side of the front, and adjust the other sides to use the side textures (when the front side is not on the top and bottom sides, the side textures will rotate 90 degrees) | / | enablePatchJabbaBarrelTextures |
+| GregTech | Infinity Spary Can Color Choosing GUI | Change the black/brown/blue/white icons that originally called Minecraft to independent icons | black_dye.png<br>brown_dye.png<br>blue_dye.png<br>white_dye.png | enableGUIAdjustmentTextures:{GT_infinity_spary_can} |
 
 
 ---
@@ -178,7 +187,11 @@ How to enable:
 >    "enableSeparateGTCopperItemTextures": true,
 >
 >    "enableSpecialBlockInventoryTextures": true,
->    "enablePatchJabbaBarrelTextures": true
+>    "enablePatchJabbaBarrelTextures": true,
+>
+>    "enableGUIAdjustmentTextures":{
+>       "GT_infinity_spary_can": true
+>    }
 >  }
 >}
 >```
@@ -208,6 +221,9 @@ Each toggle is independent, so you may include only one of them. When a single t
 - Notice: GT copper ingot and copper nugget textures go to `assets/minecraft/textures/items/`, not into GT's path.
 
 **NOT GONNA CHANGE OTHER MATERIAL TEXTURES CURRENTLY FOR GT ALREADY MAKING CHANGES IN PROGRESS.**
+
+### GT Infinity Spary Can GUI rules：
+- All the color icon textures go to `assets/minecraft/textures/items/`.
 
 ---
 

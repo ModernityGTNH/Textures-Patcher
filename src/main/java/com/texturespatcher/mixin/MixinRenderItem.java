@@ -16,6 +16,7 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.Redirect;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
+import com.texturespatcher.patch.GuiAdjustmentTextures;
 import com.texturespatcher.patch.SpecialBlockInventoryTextures;
 
 @Mixin(RenderItem.class)
@@ -44,20 +45,24 @@ public class MixinRenderItem {
         if (texManager == null) {
             return;
         }
+        RenderItem self = (RenderItem) (Object) this;
         IIcon icon = SpecialBlockInventoryTextures.iconForStack(stack);
-        if (icon == null) {
+        if (icon != null) {
+            SpecialBlockInventoryTextures.reportDrawn();
+            self.zLevel += 50.0F;
+            try {
+                draw(self, texManager, stack, x, y, icon, true);
+            } finally {
+                self.zLevel -= 50.0F;
+            }
+            ci.cancel();
             return;
         }
-
-        RenderItem self = (RenderItem) (Object) this;
-        SpecialBlockInventoryTextures.reportDrawn();
-        self.zLevel += 50.0F;
-        try {
-            draw(self, texManager, stack, x, y, icon);
-        } finally {
-            self.zLevel -= 50.0F;
+        icon = GuiAdjustmentTextures.iconForStack(stack);
+        if (icon != null) {
+            draw(self, texManager, stack, x, y, icon, false);
+            ci.cancel();
         }
-        ci.cancel();
     }
 
     // some GUIs (NEI panels and friends) call the icon-only overload directly
@@ -70,30 +75,39 @@ public class MixinRenderItem {
         if (texManager == null) {
             return;
         }
+        RenderItem self = (RenderItem) (Object) this;
         IIcon icon = SpecialBlockInventoryTextures.iconForStack(stack);
-        if (icon == null) {
+        if (icon != null) {
+            SpecialBlockInventoryTextures.reportDrawn();
+            draw(self, texManager, stack, x, y, icon, true);
+            ci.cancel();
             return;
         }
-
-        RenderItem self = (RenderItem) (Object) this;
-        SpecialBlockInventoryTextures.reportDrawn();
-        draw(self, texManager, stack, x, y, icon);
-        ci.cancel();
+        icon = GuiAdjustmentTextures.iconForStack(stack);
+        if (icon != null) {
+            draw(self, texManager, stack, x, y, icon, false);
+            ci.cancel();
+        }
     }
 
-    private static void draw(RenderItem self, TextureManager texManager, ItemStack stack, int x, int y, IIcon icon) {
+    private static void draw(RenderItem self, TextureManager texManager, ItemStack stack, int x, int y, IIcon icon,
+        boolean tint) {
         GL11.glDisable(GL11.GL_LIGHTING);
         GL11.glEnable(GL11.GL_BLEND);
         OpenGlHelper.glBlendFunc(770, 771, 1, 0);
-        texManager.bindTexture(TextureMap.locationBlocksTexture);
+        texManager.bindTexture(
+            stack.getItem().getSpriteNumber() == 0 ? TextureMap.locationBlocksTexture
+                : TextureMap.locationItemsTexture);
 
-        if (self.renderWithColor) {
+        if (tint && self.renderWithColor) {
             int color = stack.getItem().getColorFromItemStack(stack, 0);
             GL11.glColor4f(
                 (float) (color >> 16 & 255) / 255.0F,
                 (float) (color >> 8 & 255) / 255.0F,
                 (float) (color & 255) / 255.0F,
                 1.0F);
+        } else {
+            GL11.glColor4f(1.0F, 1.0F, 1.0F, 1.0F);
         }
 
         GL11.glEnable(GL11.GL_ALPHA_TEST);

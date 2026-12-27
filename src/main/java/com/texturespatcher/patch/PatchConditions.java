@@ -200,6 +200,11 @@ public final class PatchConditions {
         return mc != null && isFlagEnabled(mc, PackMetaReader.FLAG_JABBA_BARREL);
     }
 
+    public static boolean shouldPatchGUIAdjustmentGTInfinitySprayCan() {
+        Minecraft mc = Minecraft.getMinecraft();
+        return mc != null && isFlagEnabled(mc, PackMetaReader.FLAG_GUI_ADJUSTMENT);
+    }
+
     public static boolean isTextureAvailable(ResourceLocation texture) {
         Minecraft mc = Minecraft.getMinecraft();
         return mc != null && texture != null && isTextureAvailable(mc, texture);
@@ -275,6 +280,10 @@ public final class PatchConditions {
                 }
             } else if (PackMetaReader.FLAG_JABBA_BARREL.equals(flagName)) {
                 if (meta.enablePatchJabbaBarrelTextures) {
+                    return true;
+                }
+            } else if (PackMetaReader.FLAG_GUI_ADJUSTMENT.equals(flagName)) {
+                if (meta.enableGUIAdjustmentGTInfinitySprayCan) {
                     return true;
                 }
             }
