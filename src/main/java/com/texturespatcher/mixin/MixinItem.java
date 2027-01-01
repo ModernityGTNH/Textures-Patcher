@@ -2,7 +2,6 @@ package com.texturespatcher.mixin;
 
 import net.minecraft.client.renderer.texture.IIconRegister;
 import net.minecraft.item.Item;
-import net.minecraft.item.ItemMonsterPlacer;
 import net.minecraft.item.ItemStack;
 import net.minecraft.util.IIcon;
 
@@ -32,10 +31,10 @@ public class MixinItem {
 
     @Inject(method = "getIconFromDamage", at = @At("HEAD"), cancellable = true)
     private void texturespatcher$spawnEggIcon(int damage, CallbackInfoReturnable<IIcon> cir) {
-        if (!SpawnEggTextures.isActive() || !((Object) this instanceof ItemMonsterPlacer)) {
+        if (!SpawnEggTextures.isActive()) {
             return;
         }
-        IIcon icon = SpawnEggTextures.icon(damage);
+        IIcon icon = SpawnEggTextures.iconForItem((Object) this, damage);
         if (icon != null) {
             cir.setReturnValue(icon);
         }
@@ -47,6 +46,9 @@ public class MixinItem {
         IIcon icon = EnchantedBookTextures.iconForStack(stack);
         if (icon == null) {
             icon = BotanyTubeTextures.iconForStack(stack);
+        }
+        if (icon == null) {
+            icon = SpawnEggTextures.iconForItem((Object) this, stack == null ? 0 : stack.getItemDamage());
         }
         if (icon != null) {
             cir.setReturnValue(icon);
@@ -61,6 +63,9 @@ public class MixinItem {
         remap = false)
     private void texturespatcher$enchantedBookHeldIcon(ItemStack stack, int pass, CallbackInfoReturnable<IIcon> cir) {
         IIcon icon = EnchantedBookTextures.iconForStack(stack);
+        if (icon == null) {
+            icon = SpawnEggTextures.iconForStack((Object) this, stack);
+        }
         if (icon != null) {
             cir.setReturnValue(icon);
         }

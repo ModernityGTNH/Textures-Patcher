@@ -26,8 +26,9 @@
     "MixinItem",
     "MixinItemBlock",
     "MixinItemCircuitBoard",
-    "MixinItemForestryMultiPass",
+    "MixinItemCustomSpawnEgg",
     "MixinItemDye",
+    "MixinItemForestryMultiPass",
     "MixinItemInsulatedTube",
     "MixinItemMonsterPlacer",
     "MixinItemOverlay",
@@ -35,7 +36,9 @@
     "MixinItemSpawnEggVN",
     "MixinMetaGeneratedItem",
     "MixinMetaGeneratedItemX32",
-    "MixinRenderItem"
+    "MixinRenderItem",
+    "MixinSpawnEggItems",
+    "MixinSpawnEggTint"
   ],
   "server": [],
   "injectors": {

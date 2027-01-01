@@ -9,9 +9,9 @@ import org.apache.logging.log4j.Logger;
 
 public final class VillageNamesEggTextures {
 
-    public static final String GUARDIAN = "villiage_names_guardian";
+    public static final String GUARDIAN = "village_names_guardian";
 
-    public static final String ELDER_GUARDIAN = "villiage_names_elder_guardian";
+    public static final String ELDER_GUARDIAN = "village_names_elder_guardian";
 
     private static final String ICON_SUFFIX = "_spawn_egg";
 

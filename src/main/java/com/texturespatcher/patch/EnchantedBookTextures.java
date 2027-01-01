@@ -19,15 +19,12 @@ import net.minecraft.util.ResourceLocation;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
-// enchanted books get an icon that matches the only enchantment they store
-
 public final class EnchantedBookTextures {
 
     private static final Logger LOG = LogManager.getLogger("TexturesPatcher");
 
     private static final String PREFIX = "book_enchanted_";
 
-    // unlocalized name of the enchantment -> texture name under textures/items
     private static final Map<String, String> TEXTURES = new LinkedHashMap<String, String>();
 
     static {
@@ -55,6 +52,10 @@ public final class EnchantedBookTextures {
         TEXTURES.put("enchantment.durability", "unbreaking");
         TEXTURES.put("enchantment.damage.arthropods", "bane_of_arthropods");
         TEXTURES.put("enchantment.lootBonusDigger", "fortune");
+
+        TEXTURES.put("enchantment.frost_walker", "frost_walker");
+        TEXTURES.put("enchantment.mending", "mending");
+        TEXTURES.put("enchantment.swift_sneak", "swift_sneak");
     }
 
     private static final Map<String, IIcon> ICONS = new HashMap<String, IIcon>();
@@ -63,7 +64,6 @@ public final class EnchantedBookTextures {
 
     private EnchantedBookTextures() {}
 
-    // invoked by mixin at the end of {@code Item#registerIcons}, only for the enchanted book
     public static void onRegisterIcons(Item item, IIconRegister register) {
         if (!(item instanceof ItemEnchantedBook) || register == null) {
             return;

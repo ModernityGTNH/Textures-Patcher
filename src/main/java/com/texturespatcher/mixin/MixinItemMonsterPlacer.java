@@ -23,7 +23,7 @@ public class MixinItemMonsterPlacer {
 
     @Inject(method = "getIconFromDamageForRenderPass", at = @At("HEAD"), cancellable = true)
     private void texturespatcher$renderPassIcon(int damage, int pass, CallbackInfoReturnable<IIcon> cir) {
-        IIcon icon = SpawnEggTextures.icon(damage);
+        IIcon icon = SpawnEggTextures.iconForItem((Object) this, damage);
         if (icon != null) {
             cir.setReturnValue(icon);
         }
@@ -31,7 +31,7 @@ public class MixinItemMonsterPlacer {
 
     @Inject(method = "getColorFromItemStack", at = @At("HEAD"), cancellable = true)
     private void texturespatcher$clearTint(ItemStack stack, int pass, CallbackInfoReturnable<Integer> cir) {
-        if (stack != null && SpawnEggTextures.icon(stack.getItemDamage()) != null) {
+        if (stack != null && SpawnEggTextures.isPatched((Object) this, stack)) {
             cir.setReturnValue(Integer.valueOf(0xFFFFFF));
         }
     }
